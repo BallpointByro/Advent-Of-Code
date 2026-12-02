@@ -1,3 +1,5 @@
+use std::collections::HashMap;
+
 fn main() {
     // Get Input.txt
     let input = include_str!("input.txt");
@@ -11,5 +13,8 @@ fn main() {
     let waypoint4 = "g";
     let waypoint5 = "b";
     let waypoint6 = "v";
-    
+
+    for line in input {
+        ;
+    }    
 }
