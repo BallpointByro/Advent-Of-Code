@@ -15,6 +15,6 @@ fn main() {
     let waypoint6 = "v";
 
     for line in input {
-        ;
+        println!("line");
     }    
 }
