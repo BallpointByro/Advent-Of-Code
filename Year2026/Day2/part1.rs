@@ -5,5 +5,11 @@ fn main() {
 
     let robot_distance = 0i32;
 
-    // Work here
+    let waypoint1 = "r";
+    let waypoint2 = "o";
+    let waypoint3 = "y";
+    let waypoint4 = "g";
+    let waypoint5 = "b";
+    let waypoint6 = "v";
+    
 }
