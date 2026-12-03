@@ -1,12 +1,16 @@
+use std::collections::HashSet;
+
 fn main() {
     let input = include_str!("inputs.txt");
-    let mut count = 0i32;
+    let mut trees: HashSet<(i64, i64)> = HashSet::new();
 
-    for line in input.lines() {
-        println!("Checking Line: {}", line);
-        let hash_index = line.find("#");
-        println!("Hash Index: {:?}", hash_index);
-        count += hash_index;
+    for (y, line) in input.lines().enumerate() {
+        for (x, ch) in line.chars().enumerate() {
+            if ch == '#' {
+                trees.insert((x as i64, y as i64));
+            }
+        }
     }
-    println!("The answer: {}", count);
+
+    println!("Trees: {}", trees.len());
 }
