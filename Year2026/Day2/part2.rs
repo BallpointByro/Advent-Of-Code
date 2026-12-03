@@ -1,1 +1,1 @@
-// Skipped - Did NOT get it at all.
+// Skipped today - Did NOT get it at all
